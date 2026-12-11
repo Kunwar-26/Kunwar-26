@@ -1,16 +1,62 @@
-## Hi there 👋
+<h1 align="center">Hey, I'm Kunwardeep Singh 👋</h1>
+<p align="center">
+  <strong>B.Tech Artificial Intelligence Student • Full-Stack Developer • Hackathon Builder</strong>
+</p>
 
-<!--
-**Kunwar-26/Kunwar-26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/Kunwar-26?tab=repositories"><img src="https://img.shields.io/badge/Focus-Applied%20AI%20%26%20Full--Stack-0969da?style=flat-square" alt="Focus" /></a>
+  <a href="https://github.com/Kunwar-26"><img src="https://img.shields.io/badge/Hackathons-Builder%20%26%20Shipper-2ea043?style=flat-square" alt="Hackathons" /></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Pursuing **B.Tech in Artificial Intelligence** at Zenith School of AI, K.R. Mangalam University.
+- 🛠️ Building end-to-end AI applications, real-time telemetry dashboards, and autonomous agent workflows.
+- ⚡ Experienced in taking ideas from zero to deployed MVP under 24–36 hour hackathon constraints.
+- 🤖 Currently exploring local LLM orchestration, robotics kinematics (e-Yantra), and interactive 3D web visualization.
+
+---
+
+### 🏆 Featured Hackathon & Engineering Projects
+
+| Project | What It Does | Tech Stack |
+| :--- | :--- | :--- |
+| **[Mandi](https://github.com/Kunwar-26)** | AI-powered purchasing manager that automates supplier rate negotiations and procurement workflows for small food businesses. *(Startup Buildathon India)* | `Python` `LLMs` `Full-Stack` |
+| **[WasteWise](https://github.com/Kunwar-26/equinox-hackathon-wastewise)** | Civic waste-management platform featuring AI waste scanning, municipal dump reporting, scrap dealer matching, and **Lulu**, a waste-sorting assistant. *(EQUINOX Hackathon)* | `React` `AI Vision` `Node.js` |
+| **[F1-Speed-Analyser](https://github.com/Kunwar-26/F1-Speed-Analyser)** | Interactive Formula 1 telemetry and speed visualization web app with 3D spatial rendering. | `React` `Three.js` `Express` |
+
+*(Update the repository links above to match your exact repo slugs if needed.)*
+
+---
+
+### 🧰 Tech Stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>
+
+**Frontend & 3D**
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
+</p>
+
+**Backend, Cloud & AI**
+<p>
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Kunwar-26&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunwar-26&layout=compact&theme=github_dark&hide_border=true" height="165" />
+</p>
