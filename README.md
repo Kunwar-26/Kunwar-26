@@ -14,7 +14,7 @@
 - 🎓 Pursuing **B.Tech in Artificial Intelligence** at Zenith School of AI, K.R. Mangalam University.
 - 🛠️ Building end-to-end AI applications, real-time telemetry dashboards, and autonomous agent workflows.
 - ⚡ Experienced in taking ideas from zero to deployed MVP under 24–36 hour hackathon constraints.
-- 🤖 Currently exploring local LLM orchestration, robotics kinematics (e-Yantra), and interactive 3D web visualization.
+- 🤖 Currently exploring local LLM orchestration, robotics kinematics, and interactive 3D web visualization.
 
 ---
 
