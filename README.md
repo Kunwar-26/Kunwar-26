@@ -24,7 +24,7 @@
 | :--- | :--- | :--- |
 | **[Mandi](https://github.com/Kunwar-26)** | AI-powered purchasing manager that automates supplier rate negotiations and procurement workflows for small food businesses. *(Startup Buildathon India)* | `Python` `LLMs` `Full-Stack` |
 | **[WasteWise](https://github.com/Kunwar-26/equinox-hackathon-wastewise)** | Civic waste-management platform featuring AI waste scanning, municipal dump reporting, scrap dealer matching, and **Lulu**, a waste-sorting assistant. *(EQUINOX Hackathon)* | `React` `AI Vision` `Node.js` |
-| **[F1-Speed-Analyser](https://github.com/Kunwar-26/F1-Speed-Analyser)** | Interactive Formula 1 telemetry and speed visualization web app with 3D spatial rendering. | `React` `Three.js` `Express` |
+| **[PitWall 3D](https://github.com/Kunwar-26/pitwall-3d)** | Interactive Formula 1 telemetry and speed visualization web app with 3D spatial rendering. | `React` `Three.js` `Express` |
 
 *(Update the repository links above to match your exact repo slugs if needed.)*
 
